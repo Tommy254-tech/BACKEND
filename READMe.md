@@ -1,0 +1,1 @@
+full scholarship program for students in secondary schools
